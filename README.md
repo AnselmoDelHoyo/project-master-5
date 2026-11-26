@@ -260,3 +260,57 @@ El proyecto utiliza Helmet para añadir cabeceras de seguridad HTTP. Durante el 
 - Añadir autenticación con JWT.
 - Añadir tests con Jest y Supertest.
 - Añadir paginación y filtros avanzados.
+
+### Obtener todas las películas
+
+Petición:
+
+```http
+GET http://localhost:3000/movies
+```
+
+![Prueba GET de todos los personajes en Postman](media/Captura%20de%20pantalla%202026-11-26%20131549.png)
+
+### Crear una película
+
+Petición:
+
+```http
+POST http://localhost:3000/movies
+Content-Type: application/json
+```
+
+Body:
+
+```json
+{
+    "title": "Aca",
+    "director": "Anselmo Del Hoyo",
+    "year": 2004,
+    "genre": "Comedy",
+    "duration": "1:30:00"
+}
+```
+
+![Prueba POST para crear un personaje en Postman](media/Captura%20de%20pantalla%202026-11-26%20131610.png)
+
+### Editar una película
+
+Petición:
+
+```http
+PUT http://localhost:3000/movie/:id
+Content-Type: application/json
+```
+
+![Prueba PUT para editar un personaje en Postman](media/Captura%20de%20pantalla%202026-11-26%20131807.png)
+
+### Eliminar una película
+
+Petición:
+
+```http
+DELETE http://localhost:3000/movies/:id
+```
+
+![Prueba DELETE para eliminar un personaje en Postman](media/Captura%20de%20pantalla%202026-11-26%20131851.png)
